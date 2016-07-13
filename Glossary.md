@@ -9,3 +9,5 @@ Here is some of the vocabulary used by the application.
 * ***Ingestors*** are plug-ins to the ``aleph`` engine which accept crawled files and attempt to extract text pages or tabular rows from them so that they can be imported into the system. Ingestors for common file formats like Word documents, PDF files or CSV spreadsheets are included, but more exotic types can be supported by programming additional ingestors.
 * ***Analyzers*** are run after the documents have been ingested. They are used to extract additional information from a document. Examples include the extraction of entities and language detection. Again, new analyzers can be added through the plug-in system.
 * ***[[Plugins]]*** to ``aleph`` are Python classes in a Python distutils package which are exposed via the ``entry_points`` mechanism. They include crawlers, ingestors and analyzers. See ``setup.py`` in the repository root for examples.
+
+See also: [[Domain model]], [[Use cases]]
