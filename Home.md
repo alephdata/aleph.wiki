@@ -15,7 +15,7 @@
 * [[Crawling data from SQL]]
 * [[Loading Sanctions Lists]]
 * [[Metafolders]]
-* [[Coding crawlers]]
+* [[Coding crawlers]], [[Plugins]]
 * [[Maintenance]]
 
 ### Research
