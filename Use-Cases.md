@@ -9,3 +9,5 @@
   from many data sources, including web scrapers, structured sources and filesystems. 
 * As a data importer, I want to associate metadata with documents
   and entities so that users can browse by various facets. 
+
+See also: [User needs in investigative journalism](http://www.influencemapping.org/workshop/user_needs.html), notes from the  [Technology for Investigative Journalism Conference](http://www.influencemapping.org/workshop/).
