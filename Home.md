@@ -6,4 +6,4 @@ Welcome to the aleph wiki!
 
 * [[Alternatives]]
 * [[Use Cases]]
-* [[Basic domain model]]
+* [[Domain model]]
