@@ -1,6 +1,6 @@
 Custom crawlers are useful to directly import large amounts of data into the system. This can make sense for custom scrapers or crawlers where the indirection of using [[Metafolders]] is not desirable.
 
-Crawlers are Python classes and exposed via the ``entry_point`` of a Python package. To develop a custom crawler, start by setting up a separate Python package from ``aleph`` with it's own ``setup.py`` ([learn more](https://python-packaging.readthedocs.io/en/latest/)).
+Crawlers are Python classes and exposed via the ``entry_point`` of a Python package. To develop a custom crawler, start by setting up a separate Python package with it's own ``setup.py`` ([learn more](https://python-packaging.readthedocs.io/en/latest/)).
 
 A basic crawler will extend the relevant ``Crawler`` class from ``aleph`` and implement it's ``crawl()`` method:
 
@@ -22,7 +22,7 @@ class ExampleCrawler(DocumentCrawler):
 
 Besides ``emit_url``, results can also be forwarded using the ``emit_file(meta, file_path)`` method. If a crawler creates collections, it can use ``emit_collection(collection, entity_search_terms)`` which will start a partial re-index of documents.
 
-In order to make sure that ``aleph`` can find the new crawler, it must be added to the ``setup.py`` of your package:
+In order to make sure that ``aleph`` can find the new crawler, it must be added to the ``setup.py`` of your package (see [[Plugins]]):
 
 ```python
 setup(
