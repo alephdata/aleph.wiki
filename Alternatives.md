@@ -12,3 +12,5 @@
 * [nltk](http://www.nltk.org/), [patterns](http://www.clips.ua.ac.be/pattern)
 * [OpenCalais](http://www.opencalais.com/), LingPipe, AlchemyAPI
 * Omecca, eprints, fedora, dspace
+
+See also: [Influence Mapping Group](http://www.influencemapping.org/), especially: [Tools for Influence Mapping](http://www.influencemapping.org/tools/), [Technology for Investigative Journalism Conference](http://www.influencemapping.org/workshop/)
