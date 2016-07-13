@@ -3,6 +3,7 @@ Welcome to the aleph wiki!
 
 ### Installation
 
+* [[Installation]]
 * [[Docker install]] (preferred)
 * [[Development install]]
 * [[Running the tests]]
