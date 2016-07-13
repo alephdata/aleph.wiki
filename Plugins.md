@@ -29,3 +29,10 @@ The supported entry points include:
 * ``aleph.ingestors`` to support additional file type imports.
 * ``aleph.analyzers``, which are run to extract structured metadata from documents after they have been imported.
 
+## Signals
+
+TODO document beaker events.
+
+## Custom SCSS
+
+An additional configuration option, ``CUSTOM_SCSS_PATH``, can be used to specify the path to a SCSS file which will be imported into the application upon start. The given path must be  absolute, or relative to the run-time location of ``aleph``.
