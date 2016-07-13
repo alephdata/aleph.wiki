@@ -1,4 +1,4 @@
-See also: [[Runnning on macOS]]
+See also: [[Running on macOS]]
 
 If you do not wish to isolate ``aleph`` using ``docker``, you can of course run the application directly. For this to work, make sure to have the following dependencies installed:
 
