@@ -23,6 +23,10 @@
 * [[Alternatives]]
 * [[Use Cases]]
 * [[Domain model]]
+* Open design questions:
+  * [[Entity graph model]]
+  * [[Geographic information]]
+  * [[Hard disk uploader]]
 * Related blog posts:
   * [A little tour of aleph, a data search tool for reporters](http://pudo.org/blog/2016/06/29/aleph.html)
   * [Who's got dirt?](http://pudo.org/blog/2015/05/30/whos-got-dirt.html)
