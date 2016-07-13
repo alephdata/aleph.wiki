@@ -1,4 +1,4 @@
-It's possible to hook into the login code to support other providers, but you need to handle the creation of user and group roles through some specific code. This is the code used at OCCRP for OAuth via the Investigative Dashboard:
+It's possible to hook into the login code to support other providers, but you need to handle the creation of user and group roles through some specific code. This is the code used at OCCRP for OAuth via the Investigative Dashboard (it requires the use of [[Plugins]] to be activated:
 
 ```python
 @signals.handle_oauth_session.connect
@@ -22,20 +22,4 @@ def handle_occrp_oauth(sender, provider=None, session=None):
 
 def register(app=None):
     pass
-```
-This needs to be made to load as a plugin module, using a distutils entrypoint to make sure the plugin gets loaded:
-
-```python
-from setuptools import setup, find_packages
-
-setup(
-    name='aleph_occrp',
-    version='0.2',
-    [...]
-    entry_points={
-        'aleph.init': [
-            'occrpext = aleph_occrp:register'
-        ]
-    }
-)
 ```
