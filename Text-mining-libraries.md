@@ -3,6 +3,7 @@ Here's some relevant Python text mining bookmarks:
 * https://bugzilla.redhat.com/show_bug.cgi?id=191060#c1
 * https://github.com/deanmalmgren/textract/blob/master/textract/parsers/pptx_parser.py
 * https://github.com/chardet/chardet
+* https://github.com/PyYoshi/cChardet (a faster character detection library for Python)
 * http://poppler.freedesktop.org/
 * http://www.unixuser.org/~euske/python/pdfminer/index.html
 * https://mstamy2.github.io/PyPDF2/#documentation
