@@ -1,0 +1,1 @@
+Aleph's functionality can be extended via a system of plug-ins which are small Python modules. 
