@@ -38,9 +38,13 @@ Before continuing, please make sure that you have created a PostgreSQL database 
 $ createdb -E utf-8 aleph
 ```
 
+## Setting up a config file
+
 To configure ``aleph``, copy the configuration file template from ``contrib/docker_settings.py`` to a local path (e.g. ``settings.py``) and adapt it to suit your local environment. This includes setting up database and search index settings, outbound SMTP email settings, as well as OAuth and AWS credentials (see the ``docker`` section above).
 
 You must also make sure that the environment variable ``ALEPH_SETTINGS`` is set to the absolute path of the configuration file.
+
+## Create the database
 
 After setting up the configuration, you can create the database schema and search index like this:
 
@@ -49,6 +53,8 @@ $ aleph upgrade
 ```
 
 Most errors in this command will be due to an invalid configuration, please be sure you have the settings file prepared, database server and index running and all environment variables set.
+
+## Running the interface
 
 Once the database has been created, you can run a development HTTP server on localhost like this:
 
