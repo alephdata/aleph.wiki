@@ -1,6 +1,12 @@
 Welcome to the aleph wiki!
 
 
+### Installation
+
+* [[Docker install]] (preferred)
+* [[Development install]]
+* [[Running the tests]]
+
 ### Usage
 
 * [[Usage]]
