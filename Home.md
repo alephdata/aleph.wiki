@@ -23,6 +23,7 @@
 * [[Alternatives]]
 * [[Use Cases]]
 * [[Domain model]]
+* [[Decentralised pipeline]]
 * Open design questions:
   * [[Entity graph model]]
   * [[Geographic information]]
