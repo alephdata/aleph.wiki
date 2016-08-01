@@ -1,4 +1,4 @@
-This started off as an external spike project, ``leadgraph``, but the core functionality is now integrated into ``aleph``. 
+This started off as an external spike project, ``leadgraph``, but the core functionality is now integrated into ``aleph``. See also: [[Entity graph model]]
 
 The purpose of this function is to add structured graph data - such as company registries, contract or concessions info, or financial transactions to the graph database backing aleph. It will then make this graph data available as recommendations and through the scene editor. 
 
