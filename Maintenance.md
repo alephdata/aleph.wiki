@@ -30,3 +30,16 @@ Finally, a pleasantly-named command is provided to delete and re-construct both 
 $ docker-compose run worker /bin/bash
 root@worker# aleph evilshit
 ```
+
+### Deleting all pending entities
+
+This may come in handy after major entity extraction debacles:
+
+```sql
+
+DELETE FROM entity_other_name WHERE entity_other_name.entity_id IN (SELECT e.id FROM entity e WHERE e.state = 'pending');
+DELETE FROM collection_entity WHERE collection_entity.entity_id IN (SELECT e.id FROM entity e WHERE e.state = 'pending');
+DELETE FROM entity_identifier WHERE entity_identifier.entity_id IN (SELECT e.id FROM entity e WHERE e.state = 'pending');
+DELETE FROM reference WHERE reference.entity_id IN (SELECT e.id FROM entity e WHERE e.state = 'pending');
+DELETE FROM entity e WHERE e.state = 'pending';
+```
