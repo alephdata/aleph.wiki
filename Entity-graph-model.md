@@ -7,6 +7,41 @@ Making sure that users can only see the parts of the graph to which they have ex
 * Make each ``Collection`` a node and connect it to all its subjects using ``PART_OF`` relationships. Query these links at the same time as the actual data.
 * Add labels to each node to express the ``Collections`` that it belongs to. This fails because it is impossible to do an OR search on node labels in Neo4J. 
 
+## Neo4J Lead Generation Patterns
+
+```cypher
+MATCH (c:Collection)<-[:PART_OF]-(src)
+MATCH pth = (src)-[*1..3]-(dest)
+MATCH (nc:Collection)
+WHERE
+    all(n IN nodes(pth) WHERE (n)<-[:PART_OF]-(nc))
+    AND nc.id IN [250]
+RETURN src, pth, dest
+LIMIT 10;
+```
+
+```cypher
+MATCH (c:Collection)<-[:PART_OF]-(src)
+MATCH pth = (src)-[*1..3]-(dest)
+MATCH (nc:Collection)
+
+    all(n IN nodes(pth) WHERE (n)<-[:PART_OF]-(nc))
+RETURN pth
+LIMIT 10;
+```
+
+```cypher
+MATCH (c:Collection)<-[:PART_OF]-(src)
+MATCH pth = (src)-[*1..3]-(dest)
+MATCH (nc:Collection)
+WHERE
+    c.alephCollection = 250
+    AND nc.alephCollection IN [250, 39]
+    AND all(n IN nodes(pth) WHERE (n)<-[:PART_OF]-(nc))
+RETURN pth
+LIMIT 10;
+```
+
 ## Model ideas
 
 * Actor (actorName, actorFingerprint, actorLegalEntity, actorCompany, actorPerson)
