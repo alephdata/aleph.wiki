@@ -1,5 +1,11 @@
 Current idea: instead of making a formal, i.e. corporate graph, let's make a messy one that has all the attributes we can derive from our internal data structure. Then let's use it as a recommendation engine, rather than an academic research object :)
 
+## Authorisation
+
+Making sure that users can only see the parts of the graph to which they have explicit access is the hardest part of this. Every node in the graph needs to be associated with one or many collections, and every user querying the database has access to several hundred collections. The following are options for modelling this:
+
+* Make each ``Collection`` a node and connect it to all its subjects using ``PART_OF`` relationships. Query these links at the same time as the actual data.
+* Add labels to each node to express the ``Collections`` that it belongs to. This fails because it is impossible to do an OR search on node labels in Neo4J. 
 
 ## Model ideas
 
