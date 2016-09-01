@@ -43,3 +43,15 @@ DELETE FROM entity_identifier WHERE entity_identifier.entity_id IN (SELECT e.id 
 DELETE FROM reference WHERE reference.entity_id IN (SELECT e.id FROM entity e WHERE e.state = 'pending');
 DELETE FROM entity e WHERE e.state = 'pending';
 ```
+
+### Adding indexes for performance
+
+The OCCRP production site has a number of additional indexes for performance, need to document them. Going forward, here we go:
+
+#### Graph path cache queries
+
+```sql
+CREATE INDEX idx_p_path_end_collection_id ON path USING GIN ("end_collection_id");
+CREATE INDEX idx_p_path_types ON path USING GIN ("types");
+CREATE INDEX idx_p_path_labels ON path USING GIN ("labels");
+```
