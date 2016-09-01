@@ -7,7 +7,6 @@
 * [resourcecontracts.org](https://github.com/developmentseed/rw-contracts), visual browser for resource (oil, mining, etc.) contract documents.
 * [mma-dexter](https://github.com/Code4SA/mma-dexter), used by Media Monitoring Africa to do content classification and guided entity extraction of South African media.
 * [ICIJ Extract](https://github.com/icij/extract), Java-based OCR and content extraction pipeline used for large-scale leaks.
-* [nltk](http://www.nltk.org/), [patterns](http://www.clips.ua.ac.be/pattern)
 * [Hoover](https://github.com/hoover), aleph clone, trying to make it modular
 * Omecca, eprints, fedora, dspace
 
@@ -21,5 +20,6 @@
 
 * [OpenCalais](http://www.opencalais.com/), LingPipe, AlchemyAPI
 * [Apache Airflow](https://github.com/apache/incubator-airflow)
+* [nltk](http://www.nltk.org/), [patterns](http://www.clips.ua.ac.be/pattern)
 
 See also: [Influence Mapping Group](http://www.influencemapping.org/), especially: [Tools for Influence Mapping](http://www.influencemapping.org/tools/), [Technology for Investigative Journalism Conference](http://www.influencemapping.org/workshop/)
