@@ -70,3 +70,28 @@ LIMIT 10;
 * EMail (emailAddress)
   * LOCATED_IN Country
 * Date (yearMonthDay)
+
+
+## Indexing notes
+
+Neo4J queries can go from instantaneous to horrible based on the existance of an index, much quicker than Postgres. Here's the current indexing strategy: 
+
+```
+MERGE (n) SET n:Aleph;
+MERGE (n:Collection) REMOVE n:Aleph;
+
+DROP INDEX ON :Entity(id);
+DROP INDEX ON :Phone(id);
+DROP INDEX ON :Email(id);
+DROP INDEX ON :Document(id);
+DROP INDEX ON :Address(id);
+
+DROP INDEX ON :Entity(fingerprint);
+DROP INDEX ON :Phone(fingerprint);
+DROP INDEX ON :Email(fingerprint);
+DROP INDEX ON :Document(fingerprint);
+DROP INDEX ON :Address(fingerprint);
+
+CREATE CONSTRAINT ON (n:Aleph) ASSERT n.id IS UNIQUE;
+CREATE INDEX ON :Aleph(fingerprint);
+```
