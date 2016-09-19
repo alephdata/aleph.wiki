@@ -22,6 +22,13 @@ class ExampleCrawler(DocumentCrawler):
 
 Besides ``emit_url``, results can also be forwarded using the ``emit_file(meta, file_path)`` method. If a crawler creates collections, it can use ``emit_collection(collection, entity_search_terms)`` which will start a partial re-index of documents.
 
+To support indexing only new documents on incremental/update crawls, you can use `self.skip_incremental`
+```python
+    if self.skip_incremental(foreign_id):
+        logger.info("Skipping known %s", foreign_id)
+        return
+```
+
 In order to make sure that ``aleph`` can find the new crawler, it must be added to the ``setup.py`` of your package (see [[Plugins]]):
 
 ```python
