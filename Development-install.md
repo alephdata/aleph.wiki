@@ -42,7 +42,7 @@ $ createdb -E utf-8 aleph
 
 To configure ``aleph``, copy the configuration file template from ``contrib/docker_settings.py`` to a local path (e.g. ``settings.py``) and adapt it to suit your local environment. This includes setting up database and search index settings, outbound SMTP email settings, as well as OAuth and AWS credentials (see the ``docker`` section above).
 
-You must also make sure that the environment variable ``ALEPH_SETTINGS`` is set to the absolute path of the configuration file.
+You must also make sure that the environment variable ``ALEPH_SETTINGS`` is set to the absolute path of the configuration file. See [[Configuration]] for details on the available configuration options. 
 
 ## Create the database
 
