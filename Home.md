@@ -11,6 +11,7 @@
 
 * [[Usage]]
 * [[Glossary]]
+* [[Configuration]] options in ``settings.py``
 * [[Crawling files and directories]]
 * [[Crawling data from SQL]]
 * [[Loading Sanctions Lists]]
