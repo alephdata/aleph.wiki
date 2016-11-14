@@ -17,7 +17,7 @@
 * [[Loading Sanctions Lists]]
 * [[Metafolders]]
 * [[Coding crawlers]], [[Plugins]]
-* [[Maintenance]]
+* [[Maintenance]], [[Upgrading]]
 
 ### Research
 
