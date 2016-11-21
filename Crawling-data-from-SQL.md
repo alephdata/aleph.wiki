@@ -1,3 +1,5 @@
+**SQL loading was removed in Aleph 1.1 to make place for future graph loaders which will have much the same purpose. If you need to load SQL data as documents, the code can be restored into a plugin upon request.**
+
 ``aleph`` comes with a built-in method to import data from a SQL database, either by reading whole tables or the output of specific, pre-defined queries. In order to work with ``aleph's`` document pipeline, this process actually generates CSV files, which are then loaded into the system.
 
 To configure the ``crawlsql`` command, you must create a query specification as a YAML file. This will contain information regarding the database connection, source tables and queries and additional metadata.
