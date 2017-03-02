@@ -8,7 +8,9 @@ The documentation for ``aleph`` exists on Read the Docs and is versioned along w
 * [Usage](https://aleph.readthedocs.io/en/latest/usage.html)
 * [Extending Aleph](https://aleph.readthedocs.io/en/latest/plugins.html)
 
-### Research
+### Design Wiki
+
+The pages below relate to the design of ``aleph``: it's uses, functions and development roadmap. Please feel free to contribute ideas and concepts as you wish.
 
 * [[Alternatives]]
 * [[Use Cases]]
