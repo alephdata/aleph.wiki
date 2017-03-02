@@ -1,22 +1,12 @@
 ``aleph`` is a tool for indexing large amounts of both unstructured (PDF, Word, HTML) and structured (CSV, XLS, SQL) data for easy browsing and search. It is built with investigative reporting as a primary use case. ``aleph`` allows cross-referencing mentions of well-known entities (such as people and companies) against watchlists, e.g. from prior research or public datasets.
 
-### Installation
+### Software documentation
 
-* [[Installation]]
-* [[Docker install]] (preferred)
-* [[Development install]]
-* [[Running the tests]]
+The documentation for ``aleph`` exists on Read the Docs and is versioned along with the software. Please refer to these pages for the latest instructions:
 
-### Usage
-
-* [[Usage]]
-* [[Glossary]]
-* [[Configuration]] options in ``settings.py``
-* [[Crawling files and directories]]
-* [[Loading Sanctions Lists]]
-* [[Metafolders]]
-* [[Coding crawlers]], [[Plugins]]
-* [[Maintenance]], [[Upgrading]]
+* [Installation](https://aleph.readthedocs.io/en/latest/installation.html)
+* [Usage](https://aleph.readthedocs.io/en/latest/usage.html)
+* [Extending Aleph](https://aleph.readthedocs.io/en/latest/plugins.html)
 
 ### Research
 
