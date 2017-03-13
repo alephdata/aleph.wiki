@@ -8,11 +8,21 @@ This also calls into question the value of data search: reporters will submit a 
 
 ## Atoms
 
-The information produced in OCCRP's investigations typically can be grouped into the following fundamental types, atoms:
+The information produced in OCCRP's investigations typically can be grouped into the following fundamental types, their atoms:
 
 * Companies and People of interest to the investigation
 * Documents, Spreadsheets or Links to online materials
 * Notes about events or reporting hypotheses
 
 This model is obviously limited. For example, it does not very well capture information such as flight tracking data, social media intelligence, or bank transactions.
+
+These atoms are connected via secondary information, such as name matches of persons in documents, matching phone, email or postal addresses, or formal relations of family connection, company ownership, etc.
+
+The workbench should make it trivial for reporters to create instances of each of these atoms, connect them in meaningful ways (both manually and through machine-extracted links), and to share them with their colleagues.
+
+## Recommendation, not search
+
+Given an investigative context composed of such atoms, the fundamental task of ``aleph`` transforms from data *search* (i.e. responding to explicit user requests) to *recommendation* (i.e. completing an investigation context with external information).
+
+Knowing, for example, that an investigation includes two individuals makes it obvious to suggest that it should also include a company in which they both are directors.
 
