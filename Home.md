@@ -13,14 +13,15 @@ The pages below relate to the design of ``aleph``: it's uses, functions and deve
 * [[Roadmap]]
 * [[Alternatives]]
 * [[Use Cases]]
-* [[Decentralised pipeline]]
 * Open design questions:
+  * [[Investigation Workbench]]
+  * [[Decentralised pipeline]]
   * [[Entity graph model]]
-  * [[Geographic information]]
-  * [[Hard disk uploader]]
-* Related blog posts:
-  * [A little tour of aleph, a data search tool for reporters](http://pudo.org/blog/2016/06/29/aleph.html)
-  * [Who's got dirt?](http://pudo.org/blog/2015/05/30/whos-got-dirt.html)
-  * [Why influence mapping matters to journalism](http://pudo.org/blog/2014/12/13/influence-mapping-journalism.html)
-  * [Data doesn't grow in tables: harvesting journalistic insight from documents](http://pudo.org/blog/2015/05/15/document-mining.html).
+
+### External resources
+
+* [A little tour of aleph, a data search tool for reporters](http://pudo.org/blog/2016/06/29/aleph.html)
+* [Who's got dirt?](http://pudo.org/blog/2015/05/30/whos-got-dirt.html)
+* [Why influence mapping matters to journalism](http://pudo.org/blog/2014/12/13/influence-mapping-journalism.html)
+* [Data doesn't grow in tables: harvesting journalistic insight from documents](http://pudo.org/blog/2015/05/15/document-mining.html).
 * [Influence Mapping Group](http://www.influencemapping.org/)
