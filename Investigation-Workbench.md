@@ -1,0 +1,4 @@
+The notion of an investigation workbench is about turning ``aleph`` from a **data search tool** into an **investigation management tool**. The underlying idea is that it is not enough for ``aleph`` to make external data searchable, it must also allow reporters to create workspaces where they can **create, manage and share the content of their own investigations**. While this obviously represents an extension in the scope of the package, it also represents a unique value proposition in comparison to the [[Alternatives]].
+
+At the moment, the way investigative reporters manage the working state of their investigations is chaotic at best: a wild mix of notes, spreadsheets, folder structures, bulletin boards and email threads is used, but a real model of the investigation usually only exists in the head of the lead reporters. 
+
