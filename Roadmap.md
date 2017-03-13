@@ -2,7 +2,7 @@ This page contains a proposed roadmap for the ``aleph`` software package. It is 
 
 ## Milestones
 
-The following milestones form a rough-grained product development roadmap for ``aleph``. Items marked with [DNI] are requirements of OCCRP's Google Digital News Initiative grant.
+The following milestones form a rough-grained product development roadmap for ``aleph``. Items marked with [DNI] are requirements of OCCRP's Google [Digital News Initiative](https://www.digitalnewsinitiative.com/fund/) grant.
 
 ### 2017Q1 - Stabilising the code base
 
@@ -15,25 +15,25 @@ The following milestones form a rough-grained product development roadmap for ``
 
 ### 2017Q3
 
-* We need to begin early iterations on the notion of an investigation workbench, based on the current collections feature. This should include the ability to easily and quickly create entity profiles and receive additional journalistic leads based on structured data in the system.
+* We need to begin early iterations on the notion of an [[Investigation Workbench]], based on the current collections feature. This should include the ability to easily and quickly create entity profiles and receive additional journalistic leads based on structured data in the system.
 * [DNI] Improvements to the data infrastructure should include iteration on the bulk entity loading feature, the crawler system and the entity/feature extraction from documents.
 * [DNI] A better notifications subsystem should inform reporters not just about new documents matching their search terms, but also about bulk entity data that is relevant to them. It should be easier to manage and subscribe to a watch list, i.e. track bulk searches.
 
 ### 2017Q4
 
-* [DNI] At this point, the investigation workbench should have matured and provide an easy way for reporters to structure their investigative context (companies, people, documents, notes).
-* [DNI] The investigation workbench should generate useful recommendations for further paths of inquiry, including leads from documents, bulk entity databases. Users should be allowed to easily check and discard these leads.
-* [DNI] The investigation workbench should generate per-investigation graphs that can be integrated from multiple sources. 
+* [DNI] At this point, the [[Investigation Workbench]] should have matured and provide an easy way for reporters to structure their investigative context (companies, people, documents, notes).
+* [DNI] The [[Investigation Workbench]] should generate useful recommendations for further paths of inquiry, including leads from documents, bulk entity databases. Users should be allowed to easily check and discard these leads.
+* [DNI] The [[Investigation Workbench]] should generate per-investigation graphs that can be integrated from multiple sources. 
 * Consider including external data enrichment from remote databases.
 
 ### 2018Q1
 
-* [DNI] Begin implementing visual data exploration tools for the investigation workbench, including network diagrams, time lines and (possibly) map-based visualisations. 
+* [DNI] Begin implementing visual data exploration tools for the [[Investigation Workbench]], including network diagrams, time lines and (possibly) map-based visualisations. 
 * [DNI] Make sure the investigative workbench enables collaboration between reporters.
 
 ### 2018Q2
 
-* [DNI] Mature the investigation workbench, visual data representations and lead generation technology.
+* [DNI] Mature the [[Investigation Workbench]], visual data representations and lead generation technology.
 
 ### 2018Q3
 
