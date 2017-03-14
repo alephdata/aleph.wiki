@@ -1,13 +1,9 @@
 
-* As a journalist, I want to combine different types of facets which
-  represent document and entity metadata.
-* As a journalist, I want to see a list of documents that mention
-  a person/org/topic so that I can sift through the documents.
-* As a journalist, I want to intersect sets of documents that mention multiple
-  people/orgs/topics so that I can drill down on the relationships between them. 
-* As a data importer, I want to routinely crawl and import documents
-  from many data sources, including web scrapers, structured sources and filesystems. 
-* As a data importer, I want to associate metadata with documents
-  and entities so that users can browse by various facets. 
+* As an **investigative reporter**, I can digitize a large set of documents and have them uploaded, their content extracted and connections to relevant databases and prior investigations highlighted, so that I can search the information, follow leads and understand the context.
+* As an **investigative reporter**, I can organise my investigation into an [interactive case file](https://github.com/pudo/aleph/wiki/Investigation-Workbench) so that I can manage evidence, see what links exist, which part of the story still needs to be proven and share my investigation with other reporters.
+* As an **investigative reporter**, I can review automatically generated leads that link my investigation to other data sources and previous reporting, so that I can understand the full context and know where to look next.
+* As an **investigative reporter**, I can describe the structure of an offshore scheme as a crime pattern and find occurrences of that pattern within data collections so that I’ll investigate them to see if they are worth reporting.
+* As an **investigative reporter**, I want to explore the people, companies and relationships in my story in a visual way while drawing on the data present in the platform to complement my understanding, so that I can develop a better mental model of what’s going on.
+* As an **IT staffer at an investigative reporting center**, I can easily deploy a package that will let the local reporting staff to mine, manage and share documents and databases, so that my team will have access to world-class analytical capabilities.
 
 See also: [User needs in investigative journalism](http://www.influencemapping.org/workshop/user_needs.html), notes from the  [Technology for Investigative Journalism Conference](http://www.influencemapping.org/workshop/).
