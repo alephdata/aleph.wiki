@@ -6,9 +6,9 @@ Designed as a turnkey solution for small media, and small investigative teams wi
  
 Obtaining and sifting documents, discovering which entities matter and making connections can take vast amounts of time, particularly now that media increasingly rely on leaks and other large datasets. We believe that this can and should be improved. Yet few have the tools to digest and analyze such files.  
 
-The platform will be available as both a service operated by OCCRP for those media with no capacity to manage their data or as a fully documented software solution that can be spun up. Built-in tools will allow for cooperation between media users on the platform.
+The platform will be available as both a [service operated by OCCRP](https://data.occrp.org) for those media with no capacity to manage their data or as a fully documented software solution that can be spun up. Built-in tools will allow for cooperation between users on the platform.
 
-Starting with aleph’s existing data storage and search facilities, we will add unprecedented new layers for link analysis, data mining for lead generation and support for collaborative investigations that incorporate automation and machine learning to speed up research. 
+Starting with aleph’s existing data storage and search facilities, we will add unprecedented new layers for link analysis, data mining for [[Lead Generation]] and support for collaborative investigations that incorporate automation and machine learning to speed up research. 
 
 The **mining layer** comprises a range of automated robots or crawlers, each adapted for retrieving up-to-date information of a specific type, which will collectively populate the central database. Users can either subscribe to notifications based on these data feeds or perform ad-hoc queries.
 
