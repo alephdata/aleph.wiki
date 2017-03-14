@@ -20,9 +20,12 @@ These atoms are connected via secondary information, such as name matches of per
 
 The workbench should make it trivial for reporters to create instances of each of these atoms, connect them in meaningful ways (both manually and through machine-extracted links), and to share them with their colleagues.
 
+* See also [[Investigation Workbench]]
+
 ## Recommendation, not search
 
 Given an investigative context composed of such atoms, the fundamental task of ``aleph`` transforms from data *search* (i.e. responding to explicit user requests) to *recommendation* (i.e. completing an investigation context with external information).
 
 Knowing, for example, that an investigation includes two individuals makes it obvious to suggest that it should also include a company in which they both are directors.
 
+* See also [[Lead Generation]]
