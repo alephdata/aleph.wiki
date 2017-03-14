@@ -22,7 +22,7 @@ The following milestones form a rough-grained product development roadmap for ``
 ### 2017Q4
 
 * [DNI] At this point, the [[Investigation Workbench]] should have matured and provide an easy way for reporters to structure their investigative context (companies, people, documents, notes).
-* [DNI] The [[Investigation Workbench]] should generate useful recommendations for further paths of inquiry, including leads from documents, bulk entity databases. Users should be allowed to easily check and discard these leads.
+* [DNI] The [[Investigation Workbench]] should generate [useful recommendations for further paths of inquiry](https://github.com/pudo/aleph/wiki/Lead-Generation), including leads from documents, bulk entity databases. Users should be allowed to easily check and discard these leads.
 * [DNI] The [[Investigation Workbench]] should generate per-investigation graphs that can be integrated from multiple sources. 
 * Consider including external data enrichment from remote databases.
 
@@ -33,7 +33,7 @@ The following milestones form a rough-grained product development roadmap for ``
 
 ### 2018Q2
 
-* [DNI] Mature the [[Investigation Workbench]], visual data representations and lead generation technology.
+* [DNI] Mature the [[Investigation Workbench]], visual data representations and [[Lead Generation]] technology.
 
 ### 2018Q3
 
