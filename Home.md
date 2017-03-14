@@ -10,13 +10,14 @@ The documentation for ``aleph`` exists on Read the Docs and is versioned along w
 
 The pages below relate to the design of ``aleph``: it's uses, functions and development roadmap. Please feel free to contribute ideas and concepts as you wish.
 
+* [[Vision]]
 * [[Roadmap]]
-* [[Alternatives]]
 * [[Use Cases]]
 * Open design questions:
   * [[Investigation Workbench]]
   * [[Decentralised pipeline]]
   * [[Entity graph model]]
+* [[Alternatives]]
 
 ### External resources
 
