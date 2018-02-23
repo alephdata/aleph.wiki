@@ -16,11 +16,11 @@ These exist both for documents and collections. They are a little piece of text 
 
 ## Ingestors
 
-Plug-ins to the Aleph engine which accept crawled files and attempt to extract text pages or tabular rows from them so that they can be imported into the system. Ingestors for common file formats like Word documents, PDF files or CSV spreadsheets are included, but more exotic types can be supported by programming additional ingestors.
+A separate Python project which contains importers for crawled files that attempt to extract text pages, emails or tabular rows from them so that they can be imported into the system. Ingestors for common file formats like Word documents, PDF files or CSV spreadsheets are included, but more exotic types can be supported by programming additional ingestors.
 
 ## Analyzers
 
-Is what Aleph runs after the documents have been ingested. They are used to extract additional information from a document. Examples include the extraction of entities and language detection. Again, new analyzers can be added through the plug-in system.
+Is what Aleph runs after the documents have been ingested. They are used to extract additional information from a document. Examples include the extraction of entities and language detection. Again, new analyzers can be added through the [[Plugins]] system.
 
 ## Metadata
 
