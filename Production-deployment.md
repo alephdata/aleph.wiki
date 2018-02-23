@@ -35,7 +35,7 @@ host$ docker-compose down
 While the system is running, it will bind to to port `8080` of its host machine and accept incoming connections. You can check that the system is functional with a curl request:
 
 ```bash
-host$ curl http://localhost:8080
+host$ curl http://localhost:8080/api/2/statistics
 ```
 
 If your servers firewall configuration allows it, you can now also open `http://localhost:8080` in your browser and use the web interface to navigate the application.
