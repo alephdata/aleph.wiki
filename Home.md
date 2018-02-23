@@ -9,7 +9,7 @@
 ### User documentation 
 
 * [[User manual]]
-* [[How to search with Aleph]]
+* [[How to search]]
 * [[Reconciliation API]]
 * REST [[API]]
 
