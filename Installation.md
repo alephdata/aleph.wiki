@@ -3,17 +3,16 @@ for development and deployments it uses Docker containers. Below you will find
 the installation steps on how to install Aleph locally for development and
 production environment.
 
+* [[Developer setup]]
+* [[Production deployment]]
+
 ## Prerequisites
 
-Before we continue, you will need to have Docker and `docker-compose`
-installed. Please refer to their manual to learn how to set up
-[Docker](https://docs.docker.com/engine/installation/) and [docker-compose](https://docs.docker.com/compose/install/).
+Before we continue, you will need to have Docker and `docker-compose` installed. Please refer to their manual to learn how to set up [Docker](https://docs.docker.com/engine/installation/) and [docker-compose](https://docs.docker.com/compose/install/).
 
 You will also need to adapt a configuration file and may want to provide some credentials for various external services. This includes the OAuth credentials to allow Google users to login to Aleph and an email server credentials. Email server support is optional for development purposes.
 
-Inside the same repository you will find a file called `aleph.env.tmpl`.
-This is a template of the configuration file. Make a copy of this file named
-`aleph.env` and edit it as you need.
+Inside the same repository you will find a file called `aleph.env.tmpl`. This is a template of the configuration file. Make a copy of this file named `aleph.env` and edit it as you need.
 
 ### OAuth
 
@@ -29,31 +28,24 @@ http://localhost:8080/api/1/sessions/callback/google
 
 Save the client ID and the client secret as `ALEPH_OAUTH_*` values.
 
-Finally you will need to provide a value for the `ALEPH_SECRET_KEY`. A good
-example of a value is the output of `openssl rand -hex 24`.
+Finally you will need to provide a value for the `ALEPH_SECRET_KEY`. A good example of a value is the output of `openssl rand -hex 24`.
 
 ## Development installation steps
 
-Inside the Aleph repository you will find a `Dockerfile` and a
-`docker-compose.dev.yml` files. These are used to build a container with the
-application and start the relevant services.
+Inside the Aleph repository you will find a `Dockerfile` and a `docker-compose.dev.yml` files. These are used to build a container with the application and start the relevant services.
 
 You can use `make all` to set everything up and launch the web service. This is equivalent to:
 
- 1. `make build` to start the application and relevant services. You can
-    leave this open to have access to the development logs.
- 2. `make upgrade` to run the latest database migrations and create/update
-    any indexes.
- 3. `make web` to run the web-based API server and the user interface.
- 4. Open `http://localhost:8080/` in your browser to visit the application.
+1. `make build` to start the application and relevant services. You can leave this open to have access to the development logs.
+2. `make upgrade` to run the latest database migrations and create/update any indexes.
+3. `make web` to run the web-based API server and the user interface.
+4. Open `http://localhost:8080/` in your browser to visit the application.
 
-Your repository is mounted inside the docker container under the name
-`aleph_app`. You can access these services anytime by running `make shell`.
+Your repository is mounted inside the docker container under the name `aleph_app`. You can access these services anytime by running `make shell`.
 
 ### Users
 
-For development purposes, you can quickly create a new user with the
-`aleph createuser` command, inside a shell (`make shell`):
+For development purposes, you can quickly create a new user with the `aleph createuser` command, inside a shell (`make shell`):
 
 ```
 aleph createuser --email="user@example.com" --name="Alice" --is_admin --password=123abc userid123
