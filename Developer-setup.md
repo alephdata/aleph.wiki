@@ -1,13 +1,37 @@
-Inside the Aleph repository you will find a `Dockerfile` and a `docker-compose.dev.yml` files. These are used to build a container with the application and start the relevant services.
+_This page describes how to set up `aleph` for software development. Developer mode disables many security measures and it not meant to be used for internet-facing uses. [[Production deployment]] is needed instead._
 
-You can use `make all` to set everything up and launch the web service. This is equivalent to:
+## What is developer mode?
+
+Developer mode is a docker configuration for `aleph` which makes it easy to do software development and debug the tool without having to install it's dependencies on your host machine. These are the features of developer mode:
+
+* The code for the backend (api) server and the React frontend will automatically reload to reflect any changes you make in your working copy while the application is running.
+* Both backend and frontend will operate in debug mode and give more verbose error messages when a problem occurs.
+* The host machine's file system will be accessible from within aleph's docker container at `/host`.
+
+Developer mode overrides the configuration file for `docker-compose`, using `docker-compose.dev.yml` instead of `docker-compose.yml`. This is done by wrapping most developer mode commands using `make`.
+
+## Getting started
+
+As a first step, check out `aleph` from GitHub:
+
+```bash
+host$ git clone https://github.com/alephdata/aleph.git
+host$ cd aleph/
+```
+
+Once the code is downloaded, find the file called `aleph.env.tmpl` in the base directory. This is a template of the configuration file. Make a copy of this file named `aleph.env` and define settings for your local instance. Check [[System configuration]] for more information regarding the available options.
+
+With settings in place, you can use `make all` to set everything up and launch the web service. This is equivalent to the following steps:
 
 1. `make build` to start the application and relevant services. You can leave this open to have access to the development logs.
 2. `make upgrade` to run the latest database migrations and create/update any indexes.
 3. `make web` to run the web-based API server and the user interface.
-4. Open `http://localhost:8080/` in your browser to visit the application.
 
-Your repository is mounted inside the docker container under the name `aleph_app`. You can access these services anytime by running `make shell`.
+Open `http://localhost:8080/` in your browser to visit the application.
+
+## Working inside the app
+
+
 
 ## Users
 
