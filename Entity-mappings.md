@@ -1,8 +1,22 @@
-One of Aleph’s primary task is bulk entity loading from structured datasets. Aleph has a YAML syntax to represent the database operations and field translations necessary to do this.
+One of `aleph’s` core features is loading data from structured datasets, such as company registries, government databases or lists of persons of interest. These datasets often exist in a tabular form, for example as a set of database relations.
 
-Mappings are loaded with `aleph bulkload </path/to/yaml/file.yaml>`.
+In order to make it easier for the users of `aleph` to browse and search this data, entity mappings convert this tabular form into a graph that describes entities - such as companies or people - and their relationships - such as ownership or family ties. To perform this translation, the tabular source data needs to be mapped to a built-in [[Entity graph model]], which describes the different types of entities available to the system, and their respective properties (such as names, addresses, registration numbers, dates).
 
-A mapping consists of information identifying the datasets, their sources, their types, and possible access information, and a list of database queries:
+Aleph has a YAML file syntax to represent the database operations and field translations necessary to map source data in this way.
+
+Some [example mappings](https://github.com/alephdata/aleph/tree/master/mappings) are bundled with the `aleph` package.
+
+## Loading a mapping
+
+Mappings can be loaded from within a container shell with the following command:
+
+```bash
+aleph bulkload </path/to/yaml/file.yaml>
+```
+
+## Mapping file structure
+
+A mapping consists of information identifying the datasets, their sources, their types, and possible access information, and a list of database queries. 
 
 ```yaml
 <mapping name>:
