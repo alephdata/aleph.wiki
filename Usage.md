@@ -4,7 +4,7 @@ Aleph main features are available through the web interface. Data loading and ot
 
 Below are some of common use cases Aleph was designed to cover. To learn more about the needs of such a tool, please refer to the notes about the page on [user needs in investigative journalism](http://www.influencemapping.org/workshop/user_needs.html).
 
-There's also a [glossary](glossary.md) describing the keywords used in Aleph.
+There's also a [[Glossary]] describing the keywords used in Aleph.
 
 Consider some common use-cases like:
 
