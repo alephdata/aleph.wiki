@@ -5,8 +5,7 @@
 The documentation for ``aleph`` exists on Read the Docs and is versioned along with the software. Please refer to these pages for the latest instructions:
 
 * [[Installation]]
-
-[Installation](https://aleph.readthedocs.io/en/latest/installation.html) | [Usage](https://aleph.readthedocs.io/en/latest/usage.html) | [Extending Aleph](https://aleph.readthedocs.io/en/latest/plugins.html)
+* [[Usage]]
 
 * [[Glossary]]
 
