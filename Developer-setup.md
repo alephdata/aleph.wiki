@@ -67,7 +67,7 @@ If you want to quickly get some sample data in your Alpeh instance you can use `
 
 ```bash
 app# aleph crawldir /host/...some 
-
+```
 
 ## Running Tests
 
