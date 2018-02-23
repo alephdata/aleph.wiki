@@ -2,15 +2,13 @@
 
 ### Software documentation
 
-The documentation for ``aleph`` exists on Read the Docs and is versioned along with the software. Please refer to these pages for the latest instructions:
-
 * [[Installation]]
 * [[Usage]]
-
 * [[Glossary]]
 
-### End-user documentation 
+### User documentation 
 
+* [[User manual]]
 * [[How to search with Aleph]]
 * [[Reconciliation API]]
 * REST [[API]]
@@ -26,9 +24,11 @@ The pages below relate to the design of ``aleph``: it's uses, functions and deve
   * [[Investigation Workbench]]
   * [[Decentralised pipeline]]
   * [[Entity graph model]]
-* [[Alternatives]]
 
-### External resources
+
+### Resources
+
+* [[Alternatives]]
 
 * [A little tour of aleph, a data search tool for reporters](http://pudo.org/blog/2016/06/29/aleph.html)
 * [Who's got dirt?](http://pudo.org/blog/2015/05/30/whos-got-dirt.html)
