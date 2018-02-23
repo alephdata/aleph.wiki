@@ -3,7 +3,7 @@ The main `aleph` configuration file is `aleph.env`, which is loaded by docker-co
 ## Configuration options
 
 * You will need to provide a value for the `ALEPH_SECRET_KEY`. A good example of a value is the output of `openssl rand -hex 24`.
-* In order to send out notifications, Aleph needs to know the URL under which the web interface is mounted. Make sure to set the public URL (if one is available).
+* In order to send out notifications, Aleph needs to know the URL under which the web interface is mounted. Make sure to set the correct public `ALEPH_UI_URL` (if one is available).
 
 ## OAuth Credentials
 
