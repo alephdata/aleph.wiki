@@ -13,20 +13,15 @@
 * [[Reconciliation API]]
 * REST [[API]]
 
-### Design Wiki
+### Design and Development
 
 The pages below relate to the design of ``aleph``: it's uses, functions and development roadmap. Please feel free to contribute ideas and concepts as you wish.
 
+* [[System Architecture]]
 * [[Vision]]
 * [[Roadmap]]
 * [[Use Cases]]
-* Open design questions:
-  * [[Investigation Workbench]]
-
-![](https://docs.google.com/drawings/d/e/2PACX-1vRf2ckljV4Z5IBFqKnmQ2hUprrzQFW9lE7TYMe8NiKN5lemDAGS0fyN0WOnhyeOKW0VzCyWWGkl-OoK/pub?w=960&amp;h=720)
-
-### Resources
-
+* [[Investigation Workbench]]
 * [[Alternatives]]
 
 Some related blog posts and writings on other web sites:
