@@ -12,23 +12,8 @@ Before we continue, you will need to have Docker and `docker-compose` installed.
 
 You will also need to adapt a configuration file and may want to provide some credentials for various external services. This includes the OAuth credentials to allow Google users to login to Aleph and an email server credentials. Email server support is optional for development purposes.
 
-Inside the same repository you will find a file called `aleph.env.tmpl`. This is a template of the configuration file. Make a copy of this file named `aleph.env` and edit it as you need.
+Inside the same repository you will find a file called `aleph.env.tmpl`. This is a template of the configuration file. Make a copy of this file named `aleph.env` and define settings for your aleph instance. Check [[System configuration]] for more information regarding the available options.
 
-### OAuth
-
-Using OAuth for login is optional. Skip this section (and leave the config commented out) if you don't want to use it.
-
-To get the OAuth credentials please visit the [Google Developers Console](https://console.developers.google.com/).
-There you will need to [create an API key](https://support.google.com/googleapi/answer/6158862).
-In the **Authorized redirect URIs** section, use this URL:
-
-```
-http://localhost:8080/api/1/sessions/callback/google
-```
-
-Save the client ID and the client secret as `ALEPH_OAUTH_*` values.
-
-Finally you will need to provide a value for the `ALEPH_SECRET_KEY`. A good example of a value is the output of `openssl rand -hex 24`.
 
 ## Development installation steps
 
