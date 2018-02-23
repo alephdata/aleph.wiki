@@ -106,7 +106,7 @@ To create a directory, send a `POST` request to the same endpoint with metadata 
 
 #### Processing collection contents
 
-To re-analyze and re-index all of the documents and entities in a collection:
+To re-analyze and re-index all of the documents and entities in a collection (requires [[API Authorization]]):
 
 <pre>POST /api/2/collections/{collection_id}/process</pre>
 
@@ -211,7 +211,7 @@ To see a list of similar entities in the store, including a relevance score, use
 
 #### Entities write API
 
-To create a new entity, you can `POST` the metadata as JSON to the entities endpoint. It must include a `collection_id` for a collection to which you are authorized to write.
+To create a new entity, you can `POST` the metadata as JSON to the entities endpoint. It must include a `collection_id` for a collection to which you are authorized to write (see [[API Authorization]]).
 
 <pre>POST /api/2/entities</pre>
 
