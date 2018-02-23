@@ -15,6 +15,7 @@ Developer mode overrides the configuration file for `docker-compose`, using `doc
 As a first step, check out `aleph` from GitHub:
 
 ```bash
+# Use the SSH URL if you have commit access:
 host$ git clone https://github.com/alephdata/aleph.git
 host$ cd aleph/
 ```
@@ -27,11 +28,19 @@ With settings in place, you can use `make all` to set everything up and launch t
 2. `make upgrade` to run the latest database migrations and create/update any indexes.
 3. `make web` to run the web-based API server and the user interface.
 
-Open `http://localhost:8080/` in your browser to visit the application.
+Open `http://localhost:8080/` in your browser to visit the web frontend.
 
-## Working inside the app
+If any of the above steps fail, refer to the [[Troubleshooting]] page for some common stumbling blocks and their fixes.
 
+## Working in a shell
 
+During development, you will need to run command-line operations for certain tasks. In order to do so, you will first need to enter the docker container of `aleph`. To do so, run: 
+
+```bash
+host$ make shell
+```
+
+This will enter a docker container where the `aleph` shell command is available (see [[Usage]] for details). You can also access the host computers file system at `/host`. This means a file stored at `/tmp/bla.txt` on your computer can be found at `/host/tmp/bla.txt` inside the container.
 
 ## Users
 
@@ -41,11 +50,9 @@ For development purposes, you can quickly create a new user with the `aleph crea
 aleph createuser --email="user@example.com" --name="Alice" --is_admin --password=123abc userid123
 ```
 
-If you pass an email address in the `ALEPH_ADMINS` environment variable (in your `aleph.env` file) it will automatically be made admin.
+If you pass an email address in the `ALEPH_ADMINS` environment variable (in your [[System configuration]]) it will automatically be made into an admin.
 
-The user's API key is returned, which you can use in the `Authorization` HTTP header of requests to the API.
-
-If you pass a password, you can use this email address and password to log into the Web UI.
+After running `createuser`, the newly created user's API key is printed, which you can use in the `Authorization` HTTP header of requests to the [[API]]. If you pass a password, you can use this email address and password to log into the web interface.
 
 ## Loading Sample Data
 
