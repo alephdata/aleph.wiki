@@ -20,7 +20,13 @@ With the tag checked out, find the file called `aleph.env.tmpl` in the base dire
 
 NB. `aleph` is built to use Amazon Web Services Simple Storage Service in production mode. To use AWS, you will need to set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`. Amazon SQS is supported for task queueing, but has proven to be slow by comparison to RabbitMQ.
 
-Once you are happy with your configuration, you can boot the docker-compose environment:
+Once you are happy with your configuration, execute the following command to allow ElasticSearch to map its memory:
+
+```bash
+host# sysctl -w vm.max_map_count=262144
+```
+
+Finally, you can boot the docker-compose environment:
 
 ```bash
 host$ docker-compose up -d
