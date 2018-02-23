@@ -6,14 +6,14 @@ A mapping consists of information identifying the datasets, their sources, their
 
 ```
 <mapping name>:
-	label: <the dataset or sets being mapped>
-	info_url: <source url, if available>
-	category: <the type--company, land, etc.--of entities being loaded>
-	roles:
-		- <user roles>
-		- ...
-	queries:
-		...
+  label: <the dataset or sets being mapped>
+  info_url: <source url, if available>
+  category: <the type--company, land, etc.--of entities being loaded>
+  roles:
+    - <user roles>
+    - ...
+  queries:
+    ...
 ```
 
 - `MAPPING NAME`: A string to identify this mapping. Is used with `aleph bulkload` to load entities from a set of tables.
