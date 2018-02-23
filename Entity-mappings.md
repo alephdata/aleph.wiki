@@ -53,8 +53,8 @@ A query has the following form:
       properties:
 	<property name>:
           column: <table>.<column>
-	  (literal:) <string>
-	  ...
+          (literal:) <string>
+          ...
 ```
 
 Note that `-` is interpreted as an item in a list. Tables, keys, joins, and filters can all be referred to in the singular if only one item is needed (i.e. `table: <table name>`) without `-`.
