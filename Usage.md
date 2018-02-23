@@ -4,9 +4,13 @@
 
 One way to get the data into Aleph is to provide files and folders it can crawl and load the content to the database.
 
-### From files and folders
+### API-based document import
 
-Aleph provide a tool to process all the files and folders using an input path. Some files such as archives (ZIP packages or tar files) will be treated as as _virtual_ folders and all their content will be imported under its name.
+For [[production deployment]], imports can be coordinated remotely using the [[alephclient]] command-line tool. `alephclient` can be installed independently of the server software and includes a `crawldir` command which will recursively submit the contents of a folder to the `aleph` [[API]].
+
+### Local document import
+
+Aleph provide a command-line tool to process all the files and folders using an input path. Some files such as archives (ZIP packages or tar files) will be treated as as _virtual_ folders and all their content will be imported under its name.
 
 It is important to note that this method of loading data provides very limited ways of including metadata (ex.: document titles, source URLs or document languages).
 
