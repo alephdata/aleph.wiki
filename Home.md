@@ -14,6 +14,7 @@ The documentation for ``aleph`` exists on Read the Docs and is versioned along w
 
 * [[How to search with Aleph]]
 * [[Reconciliation API]]
+* REST [[API]]
 
 ### Design Wiki
 
