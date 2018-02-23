@@ -1,6 +1,7 @@
 ``aleph`` is one of many document processing and search tools targeted at journalists, activists etc. Many of these are similar in scope, ``aleph`` aims to distinguish itself by providing entity cross-referencing and seamless support for both tabular and textual data.
 
 * [DocumentCloud](https://github.com/documentcloud), the biggest document hosting site for journalistic content, including OCR and organisation- and project-level access control.
+* [uwazi](https://www.uwazi.io/), developed by HURIDOCS as a document management and annotation tool for human rights experts. 
 * [DARPA MEMEX](http://opencatalog.darpa.mil/MEMEX.html#), a coordinated research to make domain-specific deep web search engines.
 * [Overview Project](http://overviewproject.org/), document mining tool with plugin architecture, both hosted & local
 * [Transparency Toolkit](https://github.com/TransparencyToolkit), LookingGlass is an indexing server for JSON documents with support for theming, used mainly for scraped social media profiles.
