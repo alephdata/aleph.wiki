@@ -61,6 +61,6 @@ host$ make upgrade
 
 ## Not Using Docker
 
-It is strongly suggested that you use Docker to run `aleph`. If you decide to not use it, you will have to provide all package dependencies and services by hand and change the configuration file accordingly. The development team will close GitHub issues regarding non-Docker deployments if they don't contain sufficient evidence of independent research.
+It is strongly suggested that you use Docker to run `aleph`. If you decide to not use it, you will have to provide all package dependencies and services by hand and change the configuration file accordingly. The development team will close GitHub issues regarding non-Docker deployments if they don't contain sufficient evidence of independent problem-solving attempts.
 
 For a full list of system dependencies please review the [`alephdata/platform`](https://github.com/alephdata/platform/blob/master/Dockerfile) image.
