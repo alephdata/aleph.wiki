@@ -38,40 +38,48 @@ During development, you will need to run command-line operations for certain tas
 
 ```bash
 host$ make shell
+# This will result in a root shell inside the container:
+app# aleph --help
 ```
 
 This will enter a docker container where the `aleph` shell command is available (see [[Usage]] for details). You can also access the host computers file system at `/host`. This means a file stored at `/tmp/bla.txt` on your computer can be found at `/host/tmp/bla.txt` inside the container.
 
 ## Users
 
-For development purposes, you can quickly create a new user with the `aleph createuser` command, inside a shell (`make shell`):
+For development purposes, you can quickly create a new user with the `aleph createuser` command, inside a shell:
 
-```
-aleph createuser --email="user@example.com" --name="Alice" --is_admin --password=123abc userid123
+```bash
+app# aleph createuser --email="user@example.com" \
+                      --name="Alice" \
+                      --is_admin \
+                      --password=123abc \
+                      alice
 ```
 
 If you pass an email address in the `ALEPH_ADMINS` environment variable (in your [[System configuration]]) it will automatically be made into an admin.
 
 After running `createuser`, the newly created user's API key is printed, which you can use in the `Authorization` HTTP header of requests to the [[API]]. If you pass a password, you can use this email address and password to log into the web interface.
 
+
 ## Loading Sample Data
 
-If you want to quickly get some sample data in your Alpeh instance you can use `make shell` to run Aleph's crawldir on the `docs` directory.
+If you want to quickly get some sample data in your Alpeh instance you can use `crawldir` to index a small test data folder.
 
-    aleph crawldir docs
+```bash
+app# aleph crawldir /host/...some 
+
 
 ## Running Tests
 
 To run the tests, assuming you already have the `docker-compose` up and ready,
-run `make test`.
+run:
+
+```bash
+host$ make test
+```
 
 This will create a new database and run all the tests.
 
-The test settings can also be configured by making a copy of the
-`test_settings.py.tmpl` file to `test_settings.py` and editing it to
-match your configuration. You must then set the environment
-variable ``ALEPH_TEST_SETTINGS`` to point to the absolute path of that
-settings file.
 
 ## Building from a clean state
 
