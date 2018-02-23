@@ -66,7 +66,7 @@ After running `createuser`, the newly created user's API key is printed, which y
 If you want to quickly get some sample data in your Alpeh instance you can use `crawldir` to index a small test data folder.
 
 ```bash
-app# aleph crawldir /host/...some 
+app# aleph crawldir /aleph/contrib/testdata
 ```
 
 ## Running Tests
