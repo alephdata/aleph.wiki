@@ -1,8 +1,10 @@
+_This page details how to set up `aleph` in production mode. If you wish to change the source code or quickly test the software, you may wish to use the [[Developer setup]] instead._
+
 Aleph runs on PostgreSQL and ElasticSearch along with a couple of system tools like ImageMagick, Tesseract. For a full list of system dependencies please review the [`alephdata/platform`](https://github.com/alephdata/platform/blob/master/Dockerfile) docker image.
 
 If you decide to not use Docker compose, you will have to provide all these dependencies and services and change the configuration file accordingly. 
 
-Finally, aleph is optimised to use certain Amazon Web Services Simple Storage Service for storage in production mode. To use AWS, you will need to set the AWS key ID (`AWS_ACCESS_KEY_ID`) and access key (`AWS_SECRET_ACCESS_KEY`) in the [[System configuration]]. Amazon SQS support is available for task queueing.
+Finally, aleph is optimised to use certain Amazon Web Services Simple Storage Service for storage in production mode. To use AWS, you will need to set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` in the [[System configuration]]. Amazon SQS support is available for task queueing, but has proven to be very slow by comparison to RabbitMQ.
 
 ### Upgrading
 
