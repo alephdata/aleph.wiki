@@ -22,13 +22,13 @@ The pages below relate to the design of ``aleph``: it's uses, functions and deve
 * [[Use Cases]]
 * Open design questions:
   * [[Investigation Workbench]]
-  * [[Decentralised pipeline]]
-  * [[Entity graph model]]
 
 
 ### Resources
 
 * [[Alternatives]]
+
+Some related blog posts and writings on other web sites:
 
 * [A little tour of aleph, a data search tool for reporters](http://pudo.org/blog/2016/06/29/aleph.html)
 * [Who's got dirt?](http://pudo.org/blog/2015/05/30/whos-got-dirt.html)
