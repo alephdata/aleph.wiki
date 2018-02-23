@@ -16,7 +16,7 @@ host$ cd aleph/
 host$ git checkout 2.0.0  # or the latest stable tag
 ```
 
-With the tag checked out, find the file called `aleph.env.tmpl` in the base directory. This is a template of the configuration file. Make a copy of this file named `aleph.env` and define settings for your aleph instance. Check [[System configuration]] for more information regarding the available options.
+With the tag checked out, find the file called `aleph.env.tmpl` in the base directory. This is a template of the configuration file. Make a copy of this file named `aleph.env` and define settings for your local instance. Check [[System configuration]] for more information regarding the available options.
 
 NB. `aleph` is built to use Amazon Web Services Simple Storage Service in production mode. To use AWS, you will need to set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`. Amazon SQS is supported for task queueing, but has proven to be slow by comparison to RabbitMQ.
 
