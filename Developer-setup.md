@@ -69,6 +69,8 @@ If you want to quickly get some sample data in your Alpeh instance you can use `
 app# aleph crawldir /aleph/contrib/testdata
 ```
 
+To also get a sample of (non-document) entity data, consider [[loading sanctions lists]].
+
 ## Running Tests
 
 To run the tests, assuming you already have the `docker-compose` up and ready,
