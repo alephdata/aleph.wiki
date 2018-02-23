@@ -5,6 +5,7 @@ production environment.
 
 * [[Developer setup]]
 * [[Production deployment]]
+* [[Troubleshooting]]
 
 ## Prerequisites
 
