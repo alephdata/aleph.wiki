@@ -1,14 +1,6 @@
+Aleph runs on PostgreSQL and ElasticSearch along with a couple of system tools like ImageMagick, Tesseract. For a full list of system dependencies please review the [`alephdata/platform`](https://github.com/alephdata/platform/blob/master/Dockerfile) docker image.
 
-## Production deployment
-
-Aleph runs on PostgreSQL and ElasticSearch along with a couple of system
-tools like ImageMagik, Tesseract. For a full list of system dependencies
-please review the [`aleph_base` Dockerfile](https://github.com/alephdata/aleph/blob/master/Dockerfile).
-
-If you decide to not use Docker compose, you will have to provide all these
-dependencies and services and change the configuration file accordingly.
-An application only Docker image is also available at
-[`alephdata/aleph`](https://hub.docker.com/r/alephdata/aleph/).
+If you decide to not use Docker compose, you will have to provide all these dependencies and services and change the configuration file accordingly. 
 
 Finally, aleph is optimised to use certain Amazon Web Services Simple Storage Service for storage in production mode. To use AWS, you will need to set the AWS key ID (`AWS_ACCESS_KEY_ID`) and access key (`AWS_SECRET_ACCESS_KEY`) in the [[System configuration]]. Amazon SQS support is available for task queueing.
 
