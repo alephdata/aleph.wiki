@@ -49,9 +49,9 @@ A query has the following form:
       schema: <schema type>
       keys:
         - <table>.<column>
-	- ...
+        - ...
       properties:
-	<property name>:
+        <property name>:
           column: <table>.<column>
           (literal:) <string>
           ...
