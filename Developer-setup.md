@@ -29,12 +29,15 @@ If you want to quickly get some sample data in your Alpeh instance you can use `
 
     aleph crawldir docs
 
-### Frequent issues
-
-## Building from a clean state
+### Building from a clean state
 
 You can also build the Aleph images locally. This could be useful while working
 on the Dockerfile changes and new dependency upgrades.
 
 To build the image you can run `make build`, which will
 build the `alephdata/aleph` image (this will generate a production ready image).
+
+### See also
+
+* [[System configuration]]
+* [[Troubleshooting]]
