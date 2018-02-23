@@ -4,9 +4,10 @@ Aleph supports an extensive API for searching documents and entities. It can als
 
 Aleph's API tries to follow a pragmatic approach based on the following principles:
 
-*   All API calls are prefixed with an API version; this version is `/api/2/`.
-*   Responses and requests are both encoded as JSON. Requests should have the `Content-Type` and `Accept` headers set to `application/json`.
-*   The application uses Representational State Transfer (REST) principles where convenient, but also has some procedural API calls.
+* All API calls are prefixed with an API version; this version is `/api/2/`.
+* Responses and requests are both encoded as JSON. Requests should have the `Content-Type` and `Accept` headers set to `application/json`.
+* The application uses Representational State Transfer (REST) principles where convenient, but also has some procedural API calls.
+* The API allows [[API Authorization]] via an API key or JSON Web Tokens.
 
 #### Domain Model and REST Resources
 
