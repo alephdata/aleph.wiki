@@ -67,18 +67,18 @@ Note that `-` is interpreted as an item in a list. Tables, keys, joins, and filt
 - FILTERS/FILTERS_NOT: Filter by column values (optional).
 - WHERE/WHERE_NOT: Filter by SQL where statement (optional).
 - ENTITIES:
-	- SCHEMA: An entity schema as found in `aleph/schema.yaml`.
-	- KEYS: Values to use for a unique identifier (sha1 digest of properties).
-	- PROPERTIES: Entity properties, as specified by the chosen schema.
-		- PROPERTY:
-			- COLUMN: Specifies a column value to use.
-			- LITERAL: Or you may provide a literal string value to use (optional).
+  - SCHEMA: An entity schema as found in `aleph/schema.yaml`.
+  - KEYS: Values to use for a unique identifier (sha1 digest of properties).
+  - PROPERTIES: Entity properties, as specified by the chosen schema.
+    - PROPERTY:
+      - COLUMN: Specifies a column value to use.
+      - LITERAL: Or you may provide a literal string value to use (optional).
 - LINKS: (optional; schema, keys, and properties are defined as with entities)
-	- SOURCE: The source of the link is its object--if we are linking a person
-	  to a company as its director, for instance, we refer to the company as
-	  the source.
-	- TARGET: The entity that is the subject of the link. In the above example,
-	  the company's director would be the target of the link.
+  - SOURCE: The source of the link is its object--if we are linking a person
+    to a company as its director, for instance, we refer to the company as
+    the source.
+  - TARGET: The entity that is the subject of the link. In the above example,
+    the company's director would be the target of the link.
 
 ## Notes for making a good mapping (chill the join)
 
@@ -97,28 +97,28 @@ Mappings are *not* intended to perform expensive cleanup operations. Data should
       schema: LegalEntity
       keys:
         - first_table.name
-	- first_table.address
-	- first_table.id_number
+        - first_table.address
+        - first_table.id_number
       properties:
         name:
-	  column: first_table.name
+          column: first_table.name
         address:
           column: first_table.address
         idNumber:
-	  column: first_table.id_number
+          column: first_table.id_number
     second_entity:
       schema: LegalEntity
       keys:
-	- second_table.name
-	- second_table.address
-	- second_table.id_number
+        - second_table.name
+        - second_table.address
+        - second_table.id_number
       properties:
-	name:
-	  column: second_table.name
+        name:
+          column: second_table.name
         address:
-	  column: second_table.address
-	idNumber:
-	  column: second_table.id_number
+          column: second_table.address
+        idNumber:
+          column: second_table.id_number
 ```
 
 we prefer
@@ -126,39 +126,38 @@ we prefer
 ```yaml
 - database: some://database/uri
   tables:
-     - first_table
+    - first_table
   entities:
-  	first_entity:
-	  	schema: LegalEntity
-		keys:
-			- first_table.name
-			- first_table.address
-			- first_table.id_number
-		properties:
-			name:
-				column: first_table.name
-			address:
-				column: first_table.address
-			id_number:
-				column: first_table.id_number
-
+    first_entity:
+      schema: LegalEntity
+      keys:
+        - first_table.name
+        - first_table.address
+        - first_table.id_number
+      properties:
+        name:
+          column: first_table.name
+        address:
+          column: first_table.address
+        idNumber:
+          column: first_table.id_number
 - database: some://database/uri
   tables:
-  	- second_table
+    - second_table
   entities:
-	  second_entity:
-		  schema: LegalEntity
-		  keys:
-			  - second_table.name
-			  - second_table.address
-			  - second_table.id_number
-		  properties:
-			  name:
-				  column: second_table.name
-			  address:
-				  column: second_table.address
-			  id_number:
-				  column: second_table.id_number
+    second_entity:
+      schema: LegalEntity
+      keys:
+        - second_table.name
+        - second_table.address
+        - second_table.id_number
+      properties:
+        name:
+          column: second_table.name
+        address:
+          column: second_table.address
+        id_number:
+          column: second_table.id_number
 
 - database: some://database/uri
   tables:
@@ -173,7 +172,7 @@ we prefer
         - first_table.id_number
      properties:
        name:
-	 column: first_table.name	  
+   column: first_table.name    
    second_entity:
      schema: LegalEntity
      keys:
