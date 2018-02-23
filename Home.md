@@ -10,6 +10,10 @@ The documentation for ``aleph`` exists on Read the Docs and is versioned along w
 
 * [[Glossary]]
 
+### End-user documentation 
+
+* [[Reconciliation API]]
+
 ### Design Wiki
 
 The pages below relate to the design of ``aleph``: it's uses, functions and development roadmap. Please feel free to contribute ideas and concepts as you wish.
