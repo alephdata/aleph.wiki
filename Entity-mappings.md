@@ -16,7 +16,7 @@ A mapping consists of information identifying the datasets, their sources, their
     ...
 ```
 
-- `MAPPING NAME`: A string to identify this mapping. Is used with `aleph bulkload` to load entities from a set of tables.
+- `<mapping name>`: A string to identify this mapping. Is used with `aleph bulkload` to load entities from a set of tables.
 - `label`: The name of the source.
 - `info_url`: The source url.
 - `category`: What kind of record the source provides (company, land, etc.)
@@ -59,26 +59,19 @@ A query has the following form:
 
 Note that `-` is interpreted as an item in a list. Tables, keys, joins, and filters can all be referred to in the singular if only one item is needed (i.e. `table: <table name>`) without `-`.
 
-- DATABASE: A database uri. Example: `postgresql://user:pass@postgres/database`
-- CSV_URL: Alternative to DATABASE. Supported protocols: http, https, file
-- TABLES: A table or list of tables with (optional) aliases.
-- JOINS: Join(s) to perform (note that under the hood, this is a
-  `WHERE a = b` operation; may change in the future) (optional).
-- FILTERS/FILTERS_NOT: Filter by column values (optional).
-- WHERE/WHERE_NOT: Filter by SQL where statement (optional).
-- ENTITIES:
-  - SCHEMA: An entity schema as found in `aleph/schema.yaml`.
-  - KEYS: Values to use for a unique identifier (sha1 digest of properties).
-  - PROPERTIES: Entity properties, as specified by the chosen schema.
-    - PROPERTY:
-      - COLUMN: Specifies a column value to use.
-      - LITERAL: Or you may provide a literal string value to use (optional).
-- LINKS: (optional; schema, keys, and properties are defined as with entities)
-  - SOURCE: The source of the link is its object--if we are linking a person
-    to a company as its director, for instance, we refer to the company as
-    the source.
-  - TARGET: The entity that is the subject of the link. In the above example,
-    the company's director would be the target of the link.
+* ``<database uri>``: A database connection string. Example: `postgresql://user:pass@postgres/database`
+* ``<csv_url>``: Alternative to SQL database, requires a well-formatted CSV file. Supported protocols: http, https
+* ``tables`` (SQL mode only): A table or list of tables with (optional) aliases.
+* ``joins`` (SQL mode only): Join(s) to perform (note that under the hood, this is a `WHERE a = b` operation; may change in the future) (optional).
+* ``<filters>``/``<filters_not>``: Filter by column values (optional).
+- ``<where>``/``<where_not>`` (SQL mode only): Filter by SQL where statement (optional).
+- ``entities``:
+  - ``schema``: An entity schema as found in [[Entity graph model]].
+  - ``keys``: Values to use for a unique identifier (sha1 digest of properties).
+  - ``properties``: Entity properties, as specified by the chosen schema.
+    - ``<property>``: Name of a schema property defined for the given entity schema
+      - ``column``: Specifies a column value to use.
+      - ``literal``: Or you may provide a literal string value to use (optional).
 
 ## Notes for making a good mapping (chill the join)
 
