@@ -1,5 +1,7 @@
 Aleph stores a large number of documents from a variety of sources. In order to find the exact material you need, you may want to make use of some of it's advanced search operators.
 
+_You can also check the documentation of the [search engine we are using, ElasticSearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax)._
+
 ## Advanced Search Operators
 
 To find **exact matches** for a given search term, e.g. to search for a person or company, try putting the name in quotes:
