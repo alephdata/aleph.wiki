@@ -22,6 +22,12 @@ host$ cd aleph/
 
 Once the code is downloaded, find the file called `aleph.env.tmpl` in the base directory. This is a template of the configuration file. Make a copy of this file named `aleph.env` and define settings for your local instance. Check [[System configuration]] for more information regarding the available options.
 
+Also, please execute the following command to allow ElasticSearch to map its memory:
+
+```bash
+host# sysctl -w vm.max_map_count=262144
+```
+
 With settings in place, you can use `make all` to set everything up and launch the web service. This is equivalent to the following steps:
 
 1. `make build` to start the application and relevant services. You can leave this open to have access to the development logs.
