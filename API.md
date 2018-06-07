@@ -156,7 +156,7 @@ This may return an HTTP 302 redirect if the storage location for the document is
 
 For documents (text and tabular) the following API call will query the contained records (i.e. data rows or pages):
 
-<pre>GET /api/2/search/records/{document_id}</pre>
+<pre>GET /api/2/documents/{document_id}/records</pre>
 
 This accepts the following arguments:
 
@@ -168,17 +168,14 @@ This accepts the following arguments:
 
 For text documents the recognized text of a particular page can be retrieved using the following API call:
 
-<pre>GET /api/2/documents/{document_id}/pages/{page_no}</pre>
+<pre>GET /api/2/documents/{document_id}/records/{page_no}</pre>
 
 #### Tabular data API
 
-Tabular documents are divided into several, numbered sheets which reflect the structure of an (Excel) worksheet. The first (and for most tables only) sheet will be 0\. Metadata about a particular sheet is available at the following endpoint:
-
-<pre>GET /api/2/documents/{document_id}/tabular/{sheet_no}</pre>
-
+Tabular documents are divided into several, numbered sheets which reflect the structure of an (Excel) worksheet. 
 Each sheet can also be queried using the following end point, which returns only the raw tabular data:
 
-<pre>GET /api/2/documents/{document_id}/pages/{sheet_no}/rows</pre>
+<pre>GET /api/2/documents/{document_id}/records/rows</pre>
 
 This is internally build as a search endpoint, and thus accepts the following arguments:
 
