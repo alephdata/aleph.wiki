@@ -1,3 +1,10 @@
+## Missing tables
+
+If running `aleph` commands gives you warnings about missing tables, you probably need to migrate your database to the lastest schema. Try: 
+
+```
+make upgrade
+```
 
 ## Debugging ElasticSearch
 
@@ -21,6 +28,8 @@ Or to set this permanently, in `/etc/sysctl.conf` add:
 vm.max_map_count=262144
 ```
 
+### Max file descriptors
+
 If the error in your ES container contains:
 
 ```
@@ -28,6 +37,15 @@ elasticsearch_1 | [1]: max file descriptors [4096] for elasticsearch process is 
 ```
 
 Please see [the relevent ElasticSearch documentation for this issue](https://www.elastic.co/guide/en/elasticsearch/reference/current/file-descriptors.html).
+
+### ElasticSearch read-only mode
+
+When the host machine disk is over 90% full, ElasticSearch can decide to stop writes to the index as an emergency measure. To fix this, try the following: 
+
+* Run `docker system prune` on the host machine
+* Inside a `make shell`, run this CURL command: `curl -XPUT -H "Content-Type: application/json" http://elasticsearch:9200/_all/_settings -d '{"index.blocks.read_only_allow_delete": null}'`
+
+### Try turning it off and on again 
 
 If all else fails, you may just need to wait a little longer for the ES service to initialize before you run upgrade. Doing the following (after `make build`) should be sufficient:
 
