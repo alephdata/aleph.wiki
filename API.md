@@ -76,6 +76,11 @@ To create a new collection, `POST` the JSON metadata to:
 
 <pre>/api/2/collections</pre>
 
+Note that you need the fields label, collection_id, and category.
+
+Example:
+<pre>curl -H "Authorization: API-KEY" -H "Content-Type: application/json POST --data '{"label":"Pretty name of collection", "collection_id":"slug name of collection", "category":"other"}' hostname/api/2/collections</pre>
+
 #### Uploading documents to collections
 
 To upload new documents to a collection, send a `POST` request with the files and metadata to:
