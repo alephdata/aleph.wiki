@@ -217,6 +217,8 @@ To create a new entity, you can `POST` the metadata as JSON to the entities endp
 
 <pre>POST /api/2/entities</pre>
 
+Note that if you want to create a entity linked with another entity, you first need to create the linked entity if not done already. Take TaxRoll as an example, you will first need to create a Person, upon creating a Person, you get the created JSON object in return, which includes a ID. The ID is then used in the TaxRoll's Person field, this creates a connection between them.
+
 To update or delete an entity respectively, send a `POST` request with the new metadata to be added or a `DELETE` request to:
 
 <pre>/api/2/entities/{entity_id}</pre>
