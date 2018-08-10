@@ -27,12 +27,13 @@ Save the client ID and the client secret as `ALEPH_OAUTH_*` values.
 Create a new app over at https://apps.dev.microsoft.com, make a note of the KEY and secret you generate there. Callback URL should be as follows: https:///api/2/sessions/callback .
 Then add the following to aleph.env, remember to update KEY and SECRET with your values.
 
-> ALEPH_OAUTH=true
-> ALEPH_OAUTH_KEY=***************************
-> ALEPH_OAUTH_SECRET=***************************
-> ALEPH_OAUTH_NAME=Azure
-> ALEPH_OAUTH_BASE_URL=https://login.microsoftonline.com/organizations/oauth2/v2.0/
-> ALEPH_OAUTH_AUTHORIZE_URL=https://login.microsoftonline.com/organizations/oauth2/v2.0/authorize
-> ALEPH_OAUTH_TOKEN_URL=https://login.microsoftonline.com/common/oauth2/token
-> ALEPH_OAUTH_SCOPE=openid profile email user.read
-> ALEPH_OAUTH_TOKEN_METHOD=POST
+<pre>
+ALEPH_OAUTH=true
+ALEPH_OAUTH_KEY=***************************
+ALEPH_OAUTH_SECRET=***************************
+ALEPH_OAUTH_NAME=Azure
+ALEPH_OAUTH_BASE_URL=https://login.microsoftonline.com/organizations/oauth2/v2.0/
+ALEPH_OAUTH_AUTHORIZE_URL=https://login.microsoftonline.com/organizations/oauth2/v2.0/authorize
+ALEPH_OAUTH_TOKEN_URL=https://login.microsoftonline.com/common/oauth2/token
+ALEPH_OAUTH_SCOPE=openid profile email user.read
+ALEPH_OAUTH_TOKEN_METHOD=POST</pre>
