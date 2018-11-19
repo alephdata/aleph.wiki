@@ -1,1 +1,1 @@
-If you need support, please [file an issue](https://github.com/pudo/aleph/issues/new) or contact the [aleph-search](https://groups.google.com/forum/#!forum/aleph-search) mailing list. 
+If you need support, please [file an issue](https://github.com/pudo/aleph/issues/new) or join the [Aleph Slack](http://slack.alephdata.org/). 
