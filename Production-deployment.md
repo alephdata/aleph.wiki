@@ -38,6 +38,12 @@ This will run `aleph` and its dependencies in detached mode. You can shut down t
 host$ docker-compose down
 ```
 
+Before `aleph` can process any requests or data, you need to make sure it sets up the database and search index correctly by executing an upgrade:
+
+```bash
+host$ docker-compose run --rm shell aleph upgrade
+```
+
 While the system is running, it will bind to to port `8080` of its host machine and accept incoming connections. You can check that the system is functional with a curl request:
 
 ```bash
@@ -55,8 +61,8 @@ See also:
 
 Aleph does perform updates and database migrations automatically. You will have to pull new docker images or check out the latest version using Git in order to fetch the latest product version. Once you have the latest version, you can run the command bellow to upgrade the existing installation (i.e. apply changes to the database model or the search index format). In production mode, you may want to perform a backup before running an upgrade.
 
-```
-host$ make upgrade
+```bash
+host$ docker-compose run --rm shell aleph upgrade
 ```
 
 ## Not Using Docker
