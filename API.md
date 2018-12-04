@@ -109,6 +109,11 @@ Metadata of a file is sent via a JSON-encoded POST variable, `meta`, which can c
 
 To create a directory, send a `POST` request to the same endpoint with metadata but without any files.
 
+#### Managing collection permissions #####
+To get permissions specified for a given collection:
+<pre>GET /api/2/collections/{collection_id}/permissions</pre>
+This returns a JSON object with a list of all entities(groups/users) which have permissions for the given collection, and which permissions they have
+
 #### Processing collection contents
 
 To re-analyze and re-index all of the documents and entities in a collection (requires [[API Authorization]]):
