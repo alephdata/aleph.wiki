@@ -112,7 +112,9 @@ To create a directory, send a `POST` request to the same endpoint with metadata 
 #### Managing collection permissions #####
 To get permissions specified for a given collection:
 <pre>GET /api/2/collections/{collection_id}/permissions</pre>
-This returns a JSON object with a list of all entities(groups/users) which have permissions for the given collection, and which permissions they have
+This returns a JSON object with a list of all groups/users which have permissions for the given collection, and which permissions they have
+
+To update the permissions, simply update the result object with the changes and POST them to the above URL.
 
 #### Processing collection contents
 
