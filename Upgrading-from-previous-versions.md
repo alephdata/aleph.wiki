@@ -9,6 +9,10 @@ Aleph does not perform updates and database migrations automatically. (Except fo
 You will have to pull new docker images or check out the latest version using Git in order to fetch the latest product version.
 
 # Version specific notes
+
+## Upgrading to Aleph 2.3.5 from 2.3.4
+If you are running on Kubernetes without Helm, upgrade all image versions which are currently 2.3.4 to 2.3.5.
+
 ## Upgrading to Aleph 2.3.4 from 2.3.3 and older
 If  your instance is running on Kubernetes with Helm support, Helm has now become available here: https://github.com/alephdata/aleph/tree/master/platform/helm
 
