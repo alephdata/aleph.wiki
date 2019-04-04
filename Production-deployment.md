@@ -13,7 +13,7 @@ To begin a production deployment, check out a tagged version of Aleph from GitHu
 ```bash
 host$ git clone https://github.com/alephdata/aleph.git
 host$ cd aleph/
-host$ git checkout 2.0.0  # or the latest stable tag
+host$ git checkout [VERSION]  # see the github tags for the latest version
 ```
 
 With the tag checked out, find the file called `aleph.env.tmpl` in the base directory. This is a template of the configuration file. Make a copy of this file named `aleph.env` and define settings for your local instance. Check [[System configuration]] for more information regarding the available options.
