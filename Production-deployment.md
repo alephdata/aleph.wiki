@@ -18,7 +18,7 @@ host$ git checkout [VERSION]  # see the github tags for the latest version
 
 With the tag checked out, find the file called `aleph.env.tmpl` in the base directory. This is a template of the configuration file. Make a copy of this file named `aleph.env` and define settings for your local instance. Check [[System configuration]] for more information regarding the available options.
 
-NB. `aleph` is built to use Amazon Web Services Simple Storage Service in production mode. To use AWS, you will need to set the `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`. Amazon SQS is supported for task queueing, but has proven to be slow by comparison to RabbitMQ.
+NB. `aleph` ha support for multiple storage engines, including Amazon Web Services Simple Storage Service, Google storage buckets, and local file storage. Remember to configure this in your instance's configuration file. Amazon SQS is supported for task queueing, but has proven to be slow by comparison to RabbitMQ.
 
 Once you are happy with your configuration, execute the following command to allow ElasticSearch to map its memory:
 
