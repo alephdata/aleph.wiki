@@ -52,3 +52,11 @@ If all else fails, you may just need to wait a little longer for the ES service 
 1. `make shell`
 2. Inside the aleph shell run `aleph upgrade`.
 3. If that succeeds, in a new terminal run `make web` to launch the UI and API.
+
+### Clearing parts of the redis cache
+
+```bash
+redis-cli --scan --pattern ocr:* | xargs redis-cli del 
+redis-cli --scan --pattern aleph:authz:* | xargs redis-cli del 
+redis-cli --scan --pattern aleph:metadata:* | xargs redis-cli del 
+```
